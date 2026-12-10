@@ -27,12 +27,18 @@ class BaseSportProvider(ABC):
         self.DEFAULT_REFRESH_RATE: timedelta = timedelta(minutes=10)
         self.RAPID_REFRESH_RATE: timedelta = timedelta(seconds=5)
         self.data_format = "base"
+        
         self._coordinator = coordinator
         if self._coordinator:
             self.data_cache = self._coordinator.hass.data.setdefault(DOMAIN, {}).setdefault("data_cache", {})
+            self.api_mgr_store = self._coordinator.hass.data.setdefault(DOMAIN, {}).setdefault("api_mgr_store", {})
         else: # coordinator is None when called from Config Flow
             self.data_cache = {}
+            self.api_mgr_store = {}
         self._USER_AGENT = "curl/8.20.0"
+
+        self._credential_name = None
+        self._credential = None
 
     #
     #  async_update_sport_data()
@@ -51,6 +57,13 @@ class BaseSportProvider(ABC):
         return response
 
 
+
+    #
+    #  _get_credential_name()
+    #
+    def _get_credential_name(self, sport_path: str, league_path: str, team_id: str) -> str | None:
+        """Get the credential name if it exists"""
+        pass                                               # pylint: disable=unnecessary-pass
     #
     #  _get_from_cache()
     #    Return cached response if not expired
