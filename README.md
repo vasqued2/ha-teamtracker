@@ -356,7 +356,7 @@ The sensor is pretty simple: the main state is `PRE`, `IN`, `POST`, `BYE` or `NO
 - `PRE`: The game is in pre-game state. This happens when ESPN publishes the pre-game info via their API.  The lead time varies based on the league.
 - `IN`: The game is in progress.
 - `POST`: The game has completed. 
-- `BYE`: Your given team has a bye week this week. Note that attributes available are limited in this case (only abreviation, name, logo, and last updated time will be available). 
+- `BYE`: Functionality Deprecated.  
 - `NOT_FOUND`: There is no game found for your team, nor is there a bye. This can happen if an invalid league or team ID has been entered.  It can also happen at the end of the season or mid-season when ESPN hasn't published the pre-game info for the next game.  See the [Wiki for help in troubleshooting tips](https://github.com/vasqued2/ha-teamtracker/wiki/Troubleshooting:--State-=--NOT_FOUND) when you believe the sensor is incorrectly in the `NOT_FOUND` state.
 
 ### Attributes
