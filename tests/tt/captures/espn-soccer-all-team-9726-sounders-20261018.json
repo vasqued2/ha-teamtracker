@@ -1,0 +1,1649 @@
+{
+  "team": {
+    "abbreviation": "SEA",
+    "alternateColor": "0033a0",
+    "color": "2dc84d",
+    "defaultLeague": {
+      "abbreviation": "MLS",
+      "alternateId": "19",
+      "id": "770",
+      "links": [
+        {
+          "href": "https://www.espn.com/soccer/league/_/name/usa.1",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "index",
+            "desktop",
+            "league"
+          ],
+          "shortText": "Index",
+          "text": "Index"
+        },
+        {
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:770",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "index",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "shortText": "Index",
+          "text": "Index"
+        },
+        {
+          "href": "https://www.espn.com/soccer/schedule/_/league/usa.1",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "schedule",
+            "desktop",
+            "league"
+          ],
+          "shortText": "Schedule",
+          "text": "Schedule"
+        },
+        {
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:770&section=scores",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "schedule",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "shortText": "Schedule",
+          "text": "Schedule"
+        },
+        {
+          "href": "https://www.espn.com/soccer/table/_/league/usa.1",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "standings",
+            "desktop",
+            "league"
+          ],
+          "shortText": "Standings",
+          "text": "Standings"
+        },
+        {
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:770&section=standings",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "standings",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "shortText": "Standings",
+          "text": "Standings"
+        },
+        {
+          "href": "https://www.espn.com/soccer/scoreboard/_/league/usa.1",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "scores",
+            "desktop",
+            "league"
+          ],
+          "shortText": "Scores",
+          "text": "Scores"
+        },
+        {
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:770&section=scores",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "scores",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "shortText": "Scores",
+          "text": "Scores"
+        },
+        {
+          "href": "https://www.espn.com/soccer/stats/_/league/usa.1",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "stats",
+            "desktop",
+            "league"
+          ],
+          "shortText": "Stats",
+          "text": "Stats"
+        },
+        {
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:770&section=stats",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "stats",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "shortText": "Stats",
+          "text": "Stats"
+        },
+        {
+          "href": "https://www.espn.com/soccer/teams/_/league/usa.1",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "teams",
+            "desktop",
+            "league"
+          ],
+          "shortText": "Teams",
+          "text": "Teams"
+        }
+      ],
+      "logos": [
+        {
+          "alt": "",
+          "height": 500,
+          "href": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
+          "lastUpdated": "2019-05-08T16:07Z",
+          "rel": [
+            "full",
+            "default"
+          ],
+          "width": 500
+        },
+        {
+          "alt": "",
+          "height": 500,
+          "href": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/19.png",
+          "lastUpdated": "2019-05-08T16:07Z",
+          "rel": [
+            "full",
+            "dark"
+          ],
+          "width": 500
+        }
+      ],
+      "midsizeName": "USA.1",
+      "name": "MLS",
+      "season": {
+        "type": {
+          "hasStandings": true
+        }
+      },
+      "shortName": "MLS",
+      "slug": "usa.1"
+    },
+    "displayName": "Seattle Sounders FC",
+    "groups": {
+      "id": "2"
+    },
+    "id": "9726",
+    "isActive": true,
+    "leagueAbbrev": "usa.1",
+    "links": [
+      {
+        "href": "https://www.espn.com/soccer/club/_/id/9726/seattle-sounders-fc",
+        "isExternal": false,
+        "isPremium": false,
+        "language": "en-US",
+        "rel": [
+          "clubhouse",
+          "desktop",
+          "team"
+        ],
+        "shortText": "Clubhouse",
+        "text": "Clubhouse"
+      },
+      {
+        "href": "https://www.espn.com/soccer/team/stats/_/id/9726/seattle-sounders-fc",
+        "isExternal": false,
+        "isPremium": false,
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "team"
+        ],
+        "shortText": "Stats",
+        "text": "Stats"
+      },
+      {
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:9726&section=stats",
+        "isExternal": false,
+        "isPremium": false,
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "sportscenter",
+          "app",
+          "team"
+        ],
+        "shortText": "Stats",
+        "text": "Stats"
+      },
+      {
+        "href": "https://www.espn.com/soccer/team/fixtures/_/id/9726/seattle-sounders-fc",
+        "isExternal": false,
+        "isPremium": false,
+        "language": "en-US",
+        "rel": [
+          "schedule",
+          "desktop",
+          "team"
+        ],
+        "shortText": "Fixtures",
+        "text": "Fixtures"
+      },
+      {
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:9726&section=scores",
+        "isExternal": false,
+        "isPremium": false,
+        "language": "en-US",
+        "rel": [
+          "schedule",
+          "sportscenter",
+          "app",
+          "team"
+        ],
+        "shortText": "Fixtures",
+        "text": "Fixtures"
+      },
+      {
+        "href": "https://www.espn.com/soccer/team/results/_/id/9726/seattle-sounders-fc",
+        "isExternal": false,
+        "isPremium": false,
+        "language": "en-US",
+        "rel": [
+          "results",
+          "desktop",
+          "team"
+        ],
+        "shortText": "Results",
+        "text": "Results"
+      },
+      {
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:9726&section=scores",
+        "isExternal": false,
+        "isPremium": false,
+        "language": "en-US",
+        "rel": [
+          "results",
+          "sportscenter",
+          "app",
+          "team"
+        ],
+        "shortText": "Results",
+        "text": "Results"
+      },
+      {
+        "href": "https://www.espn.com/soccer/standings/_/league/usa.1",
+        "isExternal": false,
+        "isPremium": false,
+        "language": "en-US",
+        "rel": [
+          "standings",
+          "desktop",
+          "team"
+        ],
+        "shortText": "Standings",
+        "text": "Standings"
+      },
+      {
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:9726&section=standings",
+        "isExternal": false,
+        "isPremium": false,
+        "language": "en-US",
+        "rel": [
+          "standings",
+          "sportscenter",
+          "app",
+          "team"
+        ],
+        "shortText": "Standings",
+        "text": "Standings"
+      },
+      {
+        "href": "https://www.espn.com/soccer/team/squad/_/id/9726/seattle-sounders-fc",
+        "isExternal": false,
+        "isPremium": false,
+        "language": "en-US",
+        "rel": [
+          "squad",
+          "desktop",
+          "team"
+        ],
+        "shortText": "Squad",
+        "text": "Squad"
+      },
+      {
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:9726&section=squad",
+        "isExternal": false,
+        "isPremium": false,
+        "language": "en-US",
+        "rel": [
+          "squad",
+          "sportscenter",
+          "app",
+          "team"
+        ],
+        "shortText": "Squad",
+        "text": "Squad"
+      }
+    ],
+    "location": "Seattle Sounders FC",
+    "logos": [
+      {
+        "alt": "",
+        "height": 500,
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/9726.png",
+        "rel": [
+          "full",
+          "default"
+        ],
+        "width": 500
+      },
+      {
+        "alt": "",
+        "height": 500,
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/9726.png",
+        "rel": [
+          "full",
+          "dark"
+        ],
+        "width": 500
+      },
+      {
+        "alt": "",
+        "height": 4096,
+        "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/primary_logo_on_white_color.png",
+        "rel": [
+          "full",
+          "primary_logo_on_white_color"
+        ],
+        "width": 4096
+      },
+      {
+        "alt": "",
+        "height": 4096,
+        "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/primary_logo_on_black_color.png",
+        "rel": [
+          "full",
+          "primary_logo_on_black_color"
+        ],
+        "width": 4096
+      },
+      {
+        "alt": "",
+        "height": 4096,
+        "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/primary_logo_on_primary_color.png",
+        "rel": [
+          "full",
+          "primary_logo_on_primary_color"
+        ],
+        "width": 4096
+      },
+      {
+        "alt": "",
+        "height": 4096,
+        "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/primary_logo_on_secondary_color.png",
+        "rel": [
+          "full",
+          "primary_logo_on_secondary_color"
+        ],
+        "width": 4096
+      },
+      {
+        "alt": "",
+        "height": 4096,
+        "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/primary_logo_black.png",
+        "rel": [
+          "full",
+          "primary_logo_black"
+        ],
+        "width": 4096
+      },
+      {
+        "alt": "",
+        "height": 4096,
+        "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/primary_logo_white.png",
+        "rel": [
+          "full",
+          "primary_logo_white"
+        ],
+        "width": 4096
+      },
+      {
+        "alt": "",
+        "height": 4096,
+        "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/secondary_logo_on_white_color.png",
+        "rel": [
+          "full",
+          "secondary_logo_on_white_color"
+        ],
+        "width": 4096
+      },
+      {
+        "alt": "",
+        "height": 4096,
+        "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/secondary_logo_on_black_color.png",
+        "rel": [
+          "full",
+          "secondary_logo_on_black_color"
+        ],
+        "width": 4096
+      },
+      {
+        "alt": "",
+        "height": 4096,
+        "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/secondary_logo_on_primary_color.png",
+        "rel": [
+          "full",
+          "secondary_logo_on_primary_color"
+        ],
+        "width": 4096
+      },
+      {
+        "alt": "",
+        "height": 4096,
+        "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/secondary_logo_on_secondary_color.png",
+        "rel": [
+          "full",
+          "secondary_logo_on_secondary_color"
+        ],
+        "width": 4096
+      },
+      {
+        "alt": "",
+        "height": 4096,
+        "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/secondary_logo_black.png",
+        "rel": [
+          "full",
+          "secondary_logo_black"
+        ],
+        "width": 4096
+      },
+      {
+        "alt": "",
+        "height": 4096,
+        "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/secondary_logo_white.png",
+        "rel": [
+          "full",
+          "secondary_logo_white"
+        ],
+        "width": 4096
+      }
+    ],
+    "name": "Seattle Sounders FC",
+    "nextEvent": [
+      {
+        "competitions": [
+          {
+            "attendance": 0,
+            "boxscoreAvailable": true,
+            "broadcasts": [
+              {
+                "lang": "en",
+                "market": {
+                  "id": "1",
+                  "type": "National"
+                },
+                "media": {
+                  "shortName": "Apple TV"
+                },
+                "region": "us",
+                "type": {
+                  "id": "4",
+                  "shortName": "STREAMING"
+                }
+              }
+            ],
+            "competitors": [
+              {
+                "homeAway": "home",
+                "id": "22529",
+                "order": 0,
+                "team": {
+                  "abbreviation": "SD",
+                  "displayName": "San Diego FC",
+                  "id": "22529",
+                  "links": [
+                    {
+                      "href": "https://www.espn.com/soccer/club/_/id/22529/san-diego-fc",
+                      "rel": [
+                        "clubhouse",
+                        "desktop",
+                        "team"
+                      ],
+                      "text": "Clubhouse"
+                    },
+                    {
+                      "href": "https://www.espn.com/soccer/team/stats/_/id/22529/san-diego-fc",
+                      "rel": [
+                        "stats",
+                        "desktop",
+                        "team"
+                      ],
+                      "text": "Stats"
+                    },
+                    {
+                      "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:22529&section=stats",
+                      "rel": [
+                        "stats",
+                        "sportscenter",
+                        "app",
+                        "team"
+                      ],
+                      "text": "Stats"
+                    },
+                    {
+                      "href": "https://www.espn.com/soccer/team/fixtures/_/id/22529/san-diego-fc",
+                      "rel": [
+                        "schedule",
+                        "desktop",
+                        "team"
+                      ],
+                      "text": "Fixtures"
+                    },
+                    {
+                      "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:22529&section=scores",
+                      "rel": [
+                        "schedule",
+                        "sportscenter",
+                        "app",
+                        "team"
+                      ],
+                      "text": "Fixtures"
+                    },
+                    {
+                      "href": "https://www.espn.com/soccer/team/results/_/id/22529/san-diego-fc",
+                      "rel": [
+                        "results",
+                        "desktop",
+                        "team"
+                      ],
+                      "text": "Results"
+                    },
+                    {
+                      "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:22529&section=scores",
+                      "rel": [
+                        "results",
+                        "sportscenter",
+                        "app",
+                        "team"
+                      ],
+                      "text": "Results"
+                    },
+                    {
+                      "href": "https://www.espn.com/soccer/standings/_/league/usa.1",
+                      "rel": [
+                        "standings",
+                        "desktop",
+                        "team"
+                      ],
+                      "text": "Standings"
+                    },
+                    {
+                      "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:22529&section=standings",
+                      "rel": [
+                        "standings",
+                        "sportscenter",
+                        "app",
+                        "team"
+                      ],
+                      "text": "Standings"
+                    },
+                    {
+                      "href": "https://www.espn.com/soccer/team/squad/_/id/22529/san-diego-fc",
+                      "rel": [
+                        "squad",
+                        "desktop",
+                        "team"
+                      ],
+                      "text": "Squad"
+                    },
+                    {
+                      "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:22529&section=squad",
+                      "rel": [
+                        "squad",
+                        "sportscenter",
+                        "app",
+                        "team"
+                      ],
+                      "text": "Squad"
+                    }
+                  ],
+                  "location": "San Diego FC",
+                  "logos": [
+                    {
+                      "alt": "",
+                      "height": 500,
+                      "href": "https://a.espncdn.com/i/teamlogos/soccer/500/22529.png",
+                      "rel": [
+                        "full",
+                        "default"
+                      ],
+                      "width": 500
+                    },
+                    {
+                      "alt": "",
+                      "height": 500,
+                      "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/22529.png",
+                      "rel": [
+                        "full",
+                        "dark"
+                      ],
+                      "width": 500
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c7dc6b4a-1dea-305b-a0de-db4e592d3e7d/logos/primary_logo_on_white_color.png",
+                      "rel": [
+                        "full",
+                        "primary_logo_on_white_color"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c7dc6b4a-1dea-305b-a0de-db4e592d3e7d/logos/primary_logo_on_black_color.png",
+                      "rel": [
+                        "full",
+                        "primary_logo_on_black_color"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c7dc6b4a-1dea-305b-a0de-db4e592d3e7d/logos/primary_logo_on_primary_color.png",
+                      "rel": [
+                        "full",
+                        "primary_logo_on_primary_color"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c7dc6b4a-1dea-305b-a0de-db4e592d3e7d/logos/primary_logo_on_secondary_color.png",
+                      "rel": [
+                        "full",
+                        "primary_logo_on_secondary_color"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c7dc6b4a-1dea-305b-a0de-db4e592d3e7d/logos/primary_logo_black.png",
+                      "rel": [
+                        "full",
+                        "primary_logo_black"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c7dc6b4a-1dea-305b-a0de-db4e592d3e7d/logos/primary_logo_white.png",
+                      "rel": [
+                        "full",
+                        "primary_logo_white"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c7dc6b4a-1dea-305b-a0de-db4e592d3e7d/logos/secondary_logo_on_white_color.png",
+                      "rel": [
+                        "full",
+                        "secondary_logo_on_white_color"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c7dc6b4a-1dea-305b-a0de-db4e592d3e7d/logos/secondary_logo_on_black_color.png",
+                      "rel": [
+                        "full",
+                        "secondary_logo_on_black_color"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c7dc6b4a-1dea-305b-a0de-db4e592d3e7d/logos/secondary_logo_on_primary_color.png",
+                      "rel": [
+                        "full",
+                        "secondary_logo_on_primary_color"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c7dc6b4a-1dea-305b-a0de-db4e592d3e7d/logos/secondary_logo_on_secondary_color.png",
+                      "rel": [
+                        "full",
+                        "secondary_logo_on_secondary_color"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c7dc6b4a-1dea-305b-a0de-db4e592d3e7d/logos/secondary_logo_black.png",
+                      "rel": [
+                        "full",
+                        "secondary_logo_black"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c7dc6b4a-1dea-305b-a0de-db4e592d3e7d/logos/secondary_logo_white.png",
+                      "rel": [
+                        "full",
+                        "secondary_logo_white"
+                      ],
+                      "width": 4096
+                    }
+                  ],
+                  "shortDisplayName": "San Diego"
+                },
+                "type": "team",
+                "winner": false
+              },
+              {
+                "homeAway": "away",
+                "id": "9726",
+                "order": 1,
+                "team": {
+                  "abbreviation": "SEA",
+                  "displayName": "Seattle Sounders FC",
+                  "id": "9726",
+                  "links": [
+                    {
+                      "href": "https://www.espn.com/soccer/club/_/id/9726/seattle-sounders-fc",
+                      "rel": [
+                        "clubhouse",
+                        "desktop",
+                        "team"
+                      ],
+                      "text": "Clubhouse"
+                    },
+                    {
+                      "href": "https://www.espn.com/soccer/team/stats/_/id/9726/seattle-sounders-fc",
+                      "rel": [
+                        "stats",
+                        "desktop",
+                        "team"
+                      ],
+                      "text": "Stats"
+                    },
+                    {
+                      "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:9726&section=stats",
+                      "rel": [
+                        "stats",
+                        "sportscenter",
+                        "app",
+                        "team"
+                      ],
+                      "text": "Stats"
+                    },
+                    {
+                      "href": "https://www.espn.com/soccer/team/fixtures/_/id/9726/seattle-sounders-fc",
+                      "rel": [
+                        "schedule",
+                        "desktop",
+                        "team"
+                      ],
+                      "text": "Fixtures"
+                    },
+                    {
+                      "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:9726&section=scores",
+                      "rel": [
+                        "schedule",
+                        "sportscenter",
+                        "app",
+                        "team"
+                      ],
+                      "text": "Fixtures"
+                    },
+                    {
+                      "href": "https://www.espn.com/soccer/team/results/_/id/9726/seattle-sounders-fc",
+                      "rel": [
+                        "results",
+                        "desktop",
+                        "team"
+                      ],
+                      "text": "Results"
+                    },
+                    {
+                      "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:9726&section=scores",
+                      "rel": [
+                        "results",
+                        "sportscenter",
+                        "app",
+                        "team"
+                      ],
+                      "text": "Results"
+                    },
+                    {
+                      "href": "https://www.espn.com/soccer/standings/_/league/usa.1",
+                      "rel": [
+                        "standings",
+                        "desktop",
+                        "team"
+                      ],
+                      "text": "Standings"
+                    },
+                    {
+                      "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:9726&section=standings",
+                      "rel": [
+                        "standings",
+                        "sportscenter",
+                        "app",
+                        "team"
+                      ],
+                      "text": "Standings"
+                    },
+                    {
+                      "href": "https://www.espn.com/soccer/team/squad/_/id/9726/seattle-sounders-fc",
+                      "rel": [
+                        "squad",
+                        "desktop",
+                        "team"
+                      ],
+                      "text": "Squad"
+                    },
+                    {
+                      "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:9726&section=squad",
+                      "rel": [
+                        "squad",
+                        "sportscenter",
+                        "app",
+                        "team"
+                      ],
+                      "text": "Squad"
+                    }
+                  ],
+                  "location": "Seattle Sounders FC",
+                  "logos": [
+                    {
+                      "alt": "",
+                      "height": 500,
+                      "href": "https://a.espncdn.com/i/teamlogos/soccer/500/9726.png",
+                      "rel": [
+                        "full",
+                        "default"
+                      ],
+                      "width": 500
+                    },
+                    {
+                      "alt": "",
+                      "height": 500,
+                      "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/9726.png",
+                      "rel": [
+                        "full",
+                        "dark"
+                      ],
+                      "width": 500
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/primary_logo_on_white_color.png",
+                      "rel": [
+                        "full",
+                        "primary_logo_on_white_color"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/primary_logo_on_black_color.png",
+                      "rel": [
+                        "full",
+                        "primary_logo_on_black_color"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/primary_logo_on_primary_color.png",
+                      "rel": [
+                        "full",
+                        "primary_logo_on_primary_color"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/primary_logo_on_secondary_color.png",
+                      "rel": [
+                        "full",
+                        "primary_logo_on_secondary_color"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/primary_logo_black.png",
+                      "rel": [
+                        "full",
+                        "primary_logo_black"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/primary_logo_white.png",
+                      "rel": [
+                        "full",
+                        "primary_logo_white"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/secondary_logo_on_white_color.png",
+                      "rel": [
+                        "full",
+                        "secondary_logo_on_white_color"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/secondary_logo_on_black_color.png",
+                      "rel": [
+                        "full",
+                        "secondary_logo_on_black_color"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/secondary_logo_on_primary_color.png",
+                      "rel": [
+                        "full",
+                        "secondary_logo_on_primary_color"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/secondary_logo_on_secondary_color.png",
+                      "rel": [
+                        "full",
+                        "secondary_logo_on_secondary_color"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/secondary_logo_black.png",
+                      "rel": [
+                        "full",
+                        "secondary_logo_black"
+                      ],
+                      "width": 4096
+                    },
+                    {
+                      "alt": "",
+                      "height": 4096,
+                      "href": "https://a.espncdn.com/guid/c847331a-0291-a79c-5b8e-22416f8fe26a/logos/secondary_logo_white.png",
+                      "rel": [
+                        "full",
+                        "secondary_logo_white"
+                      ],
+                      "width": 4096
+                    }
+                  ],
+                  "nickname": "Sounders",
+                  "shortDisplayName": "Seattle"
+                },
+                "type": "team",
+                "winner": false
+              }
+            ],
+            "date": "2026-10-25T02:30Z",
+            "id": "761901",
+            "neutralSite": false,
+            "notes": [],
+            "odds": [
+              {
+                "awayTeamOdds": {
+                  "current": {
+                    "moneyLine": {
+                      "alternateDisplayValue": "+185",
+                      "american": "+185",
+                      "decimal": 2.85,
+                      "displayValue": "37/20",
+                      "fraction": "37/20",
+                      "value": 2.85
+                    },
+                    "pointSpread": {
+                      "alternateDisplayValue": "+0.5",
+                      "american": "+0.5"
+                    },
+                    "spread": {
+                      "alternateDisplayValue": "-155",
+                      "american": "-155",
+                      "decimal": 1.64,
+                      "displayValue": "20/31",
+                      "fraction": "20/31",
+                      "value": 1.64
+                    }
+                  },
+                  "favorite": false,
+                  "moneyLine": 185,
+                  "open": {
+                    "favorite": false,
+                    "moneyLine": {
+                      "alternateDisplayValue": "+185",
+                      "american": "+185",
+                      "decimal": 2.85,
+                      "displayValue": "37/20",
+                      "fraction": "37/20",
+                      "value": 2.85
+                    },
+                    "pointSpread": {
+                      "alternateDisplayValue": "+0.5",
+                      "american": "+0.5"
+                    },
+                    "spread": {
+                      "alternateDisplayValue": "-155",
+                      "american": "-155",
+                      "decimal": 1.64,
+                      "displayValue": "20/31",
+                      "fraction": "20/31",
+                      "value": 1.64
+                    }
+                  },
+                  "spreadOdds": -155,
+                  "team": {
+                    "abbreviation": "SEA",
+                    "id": "9726",
+                    "name": "Seattle Sounders FC"
+                  },
+                  "underdog": true
+                },
+                "homeTeamOdds": {
+                  "current": {
+                    "moneyLine": {
+                      "alternateDisplayValue": "+115",
+                      "american": "+115",
+                      "decimal": 2.15,
+                      "displayValue": "23/20",
+                      "fraction": "23/20",
+                      "value": 2.15
+                    },
+                    "pointSpread": {
+                      "alternateDisplayValue": "-0.5",
+                      "american": "-0.5"
+                    },
+                    "spread": {
+                      "alternateDisplayValue": "+105",
+                      "american": "+105",
+                      "decimal": 2.05,
+                      "displayValue": "21/20",
+                      "fraction": "21/20",
+                      "value": 2.05
+                    }
+                  },
+                  "favorite": true,
+                  "moneyLine": 115,
+                  "open": {
+                    "favorite": true,
+                    "moneyLine": {
+                      "alternateDisplayValue": "+115",
+                      "american": "+115",
+                      "decimal": 2.15,
+                      "displayValue": "23/20",
+                      "fraction": "23/20",
+                      "value": 2.15
+                    },
+                    "pointSpread": {
+                      "alternateDisplayValue": "-0.5",
+                      "american": "-0.5"
+                    },
+                    "spread": {
+                      "alternateDisplayValue": "+105",
+                      "american": "+105",
+                      "decimal": 2.05,
+                      "displayValue": "21/20",
+                      "fraction": "21/20",
+                      "value": 2.05
+                    }
+                  },
+                  "spreadOdds": 105,
+                  "team": {
+                    "abbreviation": "SD",
+                    "id": "22529",
+                    "name": "San Diego FC"
+                  },
+                  "underdog": false
+                },
+                "links": [
+                  {
+                    "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34853985%3Foutcomes%3D0ML86804933_1",
+                    "isExternal": true,
+                    "isPremium": false,
+                    "language": "en-US",
+                    "rel": [
+                      "home",
+                      "desktop",
+                      "bets",
+                      "draftkings"
+                    ],
+                    "shortText": "Home Bet",
+                    "text": "Home Bet"
+                  },
+                  {
+                    "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34853985%3Foutcomes%3D0ML86804933_3",
+                    "isExternal": true,
+                    "isPremium": false,
+                    "language": "en-US",
+                    "rel": [
+                      "away",
+                      "desktop",
+                      "bets",
+                      "draftkings"
+                    ],
+                    "shortText": "Away Bet",
+                    "text": "Away Bet"
+                  },
+                  {
+                    "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34853985%3Foutcomes%3D0ML86804933_2",
+                    "isExternal": true,
+                    "isPremium": false,
+                    "language": "en-US",
+                    "rel": [
+                      "draw",
+                      "desktop",
+                      "bets",
+                      "draftkings"
+                    ],
+                    "shortText": "Draw Bet",
+                    "text": "Draw Bet"
+                  },
+                  {
+                    "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34853985%3Foutcomes%3D0HC86805293N50_1",
+                    "isExternal": true,
+                    "isPremium": false,
+                    "language": "en-US",
+                    "rel": [
+                      "homeSpread",
+                      "desktop",
+                      "bets"
+                    ],
+                    "shortText": "Home Point Spread",
+                    "text": "Home Point Spread"
+                  },
+                  {
+                    "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34853985%3Foutcomes%3D0HC86805293P50_3",
+                    "isExternal": true,
+                    "isPremium": false,
+                    "language": "en-US",
+                    "rel": [
+                      "awaySpread",
+                      "desktop",
+                      "bets"
+                    ],
+                    "shortText": "Away Point Spread",
+                    "text": "Away Point Spread"
+                  },
+                  {
+                    "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34853985%3Foutcomes%3D0OU86805288O350_1",
+                    "isExternal": true,
+                    "isPremium": false,
+                    "language": "en-US",
+                    "rel": [
+                      "over",
+                      "desktop",
+                      "bets"
+                    ],
+                    "shortText": "Over Odds",
+                    "text": "Over Odds"
+                  },
+                  {
+                    "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34853985%3Foutcomes%3D0OU86805288U350_3",
+                    "isExternal": true,
+                    "isPremium": false,
+                    "language": "en-US",
+                    "rel": [
+                      "under",
+                      "desktop",
+                      "bets"
+                    ],
+                    "shortText": "Under Odds",
+                    "text": "Under Odds"
+                  },
+                  {
+                    "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34853985",
+                    "isExternal": true,
+                    "isPremium": false,
+                    "language": "en-US",
+                    "rel": [
+                      "game",
+                      "desktop",
+                      "bets"
+                    ],
+                    "shortText": "Game",
+                    "text": "Game"
+                  }
+                ]
+              }
+            ],
+            "status": {
+              "addedClock": 0,
+              "clock": 0,
+              "displayClock": "0'",
+              "period": 0,
+              "type": {
+                "completed": false,
+                "description": "Scheduled",
+                "detail": "Sat, October 24th at 10:30 PM EDT",
+                "id": "1",
+                "name": "STATUS_SCHEDULED",
+                "shortDetail": "10/24 - 10:30 PM EDT",
+                "state": "pre"
+              }
+            },
+            "tickets": [
+              {
+                "description": "Seattle Sounders FC at San Diego FC",
+                "id": "6324672",
+                "links": [
+                  {
+                    "href": "https://www.vividseats.com/san-diego-fc-tickets-snapdragon-stadium-10-24-2026--sports-mls/production/6324672?wsUser=717",
+                    "rel": [
+                      "tickets",
+                      "desktop",
+                      "event"
+                    ]
+                  },
+                  {
+                    "href": "https://www.vividseats.com/venues/snapdragon-stadium-tickets.html?wsUser=717",
+                    "rel": [
+                      "tickets",
+                      "desktop",
+                      "venue"
+                    ]
+                  }
+                ],
+                "maxPrice": 1560,
+                "numberAvailable": 7537,
+                "startingPrice": 25,
+                "summary": "Tickets as low as $25",
+                "totalPostings": 1494
+              }
+            ],
+            "ticketsAvailable": true,
+            "timeValid": true,
+            "venue": {
+              "address": {
+                "city": "San Diego, California",
+                "country": "USA"
+              },
+              "fullName": "Snapdragon Stadium"
+            }
+          }
+        ],
+        "date": "2026-10-25T02:30Z",
+        "id": "761901",
+        "league": {
+          "abbreviation": "MLS",
+          "alternateId": "19",
+          "id": "770",
+          "isTournament": false,
+          "midsizeName": "USA.1",
+          "name": "MLS",
+          "shortName": "MLS",
+          "slug": "usa.1"
+        },
+        "links": [
+          {
+            "href": "https://www.espn.com/soccer/match/_/gameId/761901/seattle-sounders-fc-san-diego-fc",
+            "isExternal": false,
+            "isPremium": false,
+            "language": "en-US",
+            "rel": [
+              "summary",
+              "desktop",
+              "event"
+            ],
+            "shortText": "Summary",
+            "text": "Summary"
+          },
+          {
+            "href": "https://m.espn.com/soccer/match?gameId=761901&action=summary",
+            "isExternal": false,
+            "isPremium": false,
+            "language": "en-US",
+            "rel": [
+              "summary",
+              "mobile",
+              "event"
+            ],
+            "shortText": "Summary",
+            "text": "Summary"
+          },
+          {
+            "href": "sportscenter://x-callback-url/showGame?sportName=soccer&leagueAbbrev=usa.1&gameId=761901",
+            "isExternal": false,
+            "isPremium": false,
+            "language": "en-US",
+            "rel": [
+              "summary",
+              "sportscenter",
+              "app",
+              "event"
+            ],
+            "shortText": "Summary",
+            "text": "Summary"
+          },
+          {
+            "href": "https://www.espn.com/soccer/video/_/gameId/761901",
+            "isExternal": false,
+            "isPremium": false,
+            "language": "en-US",
+            "rel": [
+              "videos",
+              "desktop",
+              "event"
+            ],
+            "shortText": "Videos",
+            "text": "Videos"
+          },
+          {
+            "href": "https://www.espn.com/soccer/table/_/league/usa.1",
+            "isExternal": false,
+            "isPremium": false,
+            "language": "en-US",
+            "rel": [
+              "standings",
+              "desktop",
+              "event"
+            ],
+            "shortText": "Table",
+            "text": "Table"
+          },
+          {
+            "href": "https://www.espn.com/soccer/odds/_/gameId/761901",
+            "isExternal": false,
+            "isPremium": false,
+            "language": "en-US",
+            "rel": [
+              "odds",
+              "desktop",
+              "event"
+            ],
+            "shortText": "Odds",
+            "text": "Odds"
+          },
+          {
+            "href": "https://m.espn.com/soccer/odds/_/gameId/761901",
+            "isExternal": false,
+            "isPremium": false,
+            "language": "en-US",
+            "rel": [
+              "odds",
+              "mobile",
+              "event"
+            ],
+            "shortText": "Odds",
+            "text": "Odds"
+          },
+          {
+            "href": "https://www.espn.com/soccer/table/_/gameId/761901",
+            "isExternal": false,
+            "isPremium": false,
+            "language": "en-US",
+            "rel": [
+              "livestandings",
+              "desktop",
+              "event"
+            ],
+            "shortText": "Live Table",
+            "text": "Live Table"
+          },
+          {
+            "href": "https://www.espn.com/soccer/matchstats/_/gameId/761901",
+            "isExternal": false,
+            "isPremium": false,
+            "language": "en-US",
+            "rel": [
+              "stats",
+              "desktop",
+              "event"
+            ],
+            "shortText": "Statistics",
+            "text": "Statistics"
+          },
+          {
+            "href": "https://www.espn.com/soccer/commentary/_/gameId/761901",
+            "isExternal": false,
+            "isPremium": false,
+            "language": "en-US",
+            "rel": [
+              "commentary",
+              "desktop",
+              "event"
+            ],
+            "shortText": "Commentary",
+            "text": "Commentary"
+          },
+          {
+            "href": "http://www.bet365.com/home/?affiliate=365_351846",
+            "isExternal": true,
+            "isPremium": false,
+            "language": "en-US",
+            "rel": [
+              "bet365",
+              "desktop",
+              "event"
+            ],
+            "shortText": "Bet 365",
+            "text": "Bet 365"
+          },
+          {
+            "href": "https://www.espn.com/soccer/player-stats/_/gameId/761901/league/usa.1",
+            "isExternal": false,
+            "isPremium": false,
+            "language": "en-US",
+            "rel": [
+              "player-stats",
+              "desktop",
+              "event"
+            ],
+            "shortText": "Player Stats",
+            "text": "Player Stats"
+          },
+          {
+            "href": "https://www.espn.com/soccer/team-stats/_/gameId/761901/league/usa.1",
+            "isExternal": false,
+            "isPremium": false,
+            "language": "en-US",
+            "rel": [
+              "team-stats",
+              "desktop",
+              "event"
+            ],
+            "shortText": "Team Stats",
+            "text": "Team Stats"
+          }
+        ],
+        "name": "Seattle Sounders FC at San Diego FC",
+        "season": {
+          "displayName": "2026 MLS",
+          "year": 2026
+        },
+        "seasonType": {
+          "abbreviation": "2026 MLS",
+          "id": "1",
+          "name": "Regular Season",
+          "type": 13846
+        },
+        "shortName": "SEA @ SD",
+        "timeValid": true
+      }
+    ],
+    "nickname": "Sounders",
+    "record": {
+      "items": [
+        {
+          "description": "Overall Record",
+          "stats": [
+            {
+              "name": "awayPointsFor",
+              "value": 15
+            },
+            {
+              "name": "pointsAgainst",
+              "value": 37
+            },
+            {
+              "name": "awayGamesPlayed",
+              "value": 15
+            },
+            {
+              "name": "advanced",
+              "value": 0
+            },
+            {
+              "name": "awayWins",
+              "value": 4
+            },
+            {
+              "name": "deductions",
+              "value": 0
+            },
+            {
+              "name": "losses",
+              "value": 10
+            },
+            {
+              "name": "points",
+              "value": 42
+            },
+            {
+              "name": "homeWins",
+              "value": 7
+            },
+            {
+              "name": "pointDifferential",
+              "value": 2
+            },
+            {
+              "name": "homePointsAgainst",
+              "value": 21
+            },
+            {
+              "name": "gamesPlayed",
+              "value": 30
+            },
+            {
+              "name": "ties",
+              "value": 9
+            },
+            {
+              "name": "awayLosses",
+              "value": 6
+            },
+            {
+              "name": "rank",
+              "value": 7
+            },
+            {
+              "name": "homePointsFor",
+              "value": 24
+            },
+            {
+              "name": "awayTies",
+              "value": 5
+            },
+            {
+              "name": "wins",
+              "value": 11
+            },
+            {
+              "name": "ppg",
+              "value": 0
+            },
+            {
+              "name": "rankChange",
+              "value": 0
+            },
+            {
+              "name": "homeTies",
+              "value": 4
+            },
+            {
+              "name": "pointsFor",
+              "value": 39
+            },
+            {
+              "name": "homeLosses",
+              "value": 4
+            },
+            {
+              "name": "streak",
+              "value": 0
+            },
+            {
+              "name": "homeGamesPlayed",
+              "value": 15
+            },
+            {
+              "name": "awayPointsAgainst",
+              "value": 16
+            }
+          ],
+          "summary": "11-9-10",
+          "type": "total"
+        }
+      ]
+    },
+    "shortDisplayName": "Seattle",
+    "slug": "usa.seattle",
+    "standingSummary": "13th in MLS",
+    "uid": "s:600~t:9726"
+  }
+}
