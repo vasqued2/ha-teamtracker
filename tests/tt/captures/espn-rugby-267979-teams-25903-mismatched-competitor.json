@@ -1,0 +1,262 @@
+{
+  "team": {
+    "abbreviation": "LEI",
+    "color": "006633",
+    "displayName": "Leicester Tigers",
+    "id": "25903",
+    "isActive": true,
+    "links": [
+      {
+        "href": "https://www.espn.com/rugby/team/_/id/25903/leicester-tigers",
+        "isExternal": false,
+        "isPremium": false,
+        "language": "en-US",
+        "rel": [
+          "clubhouse",
+          "desktop",
+          "team"
+        ],
+        "shortText": "Clubhouse",
+        "text": "Clubhouse"
+      },
+      {
+        "href": "https://en.espn.co.uk/leicester-tigers/rugby/player/caps.html?team=25903",
+        "isExternal": false,
+        "isPremium": false,
+        "language": "en-US",
+        "rel": [
+          "caps",
+          "desktop",
+          "team"
+        ],
+        "shortText": "Caps",
+        "text": "Caps"
+      }
+    ],
+    "logos": [
+      {
+        "alt": "",
+        "height": 500,
+        "href": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25903.png",
+        "rel": [
+          "full",
+          "default"
+        ],
+        "width": 500
+      },
+      {
+        "alt": "",
+        "height": 500,
+        "href": "https://a.espncdn.com/i/teamlogos/rugby/teams/500-dark/25903.png",
+        "rel": [
+          "full",
+          "dark"
+        ],
+        "width": 500
+      }
+    ],
+    "name": "Leicester Tigers",
+    "nextEvent": [
+      {
+        "competitions": [
+          {
+            "attendance": 0,
+            "boxscoreAvailable": false,
+            "broadcasts": [],
+            "competitors": [
+              {
+                "homeAway": "home",
+                "id": "25903",
+                "order": 0,
+                "team": {
+                  "abbreviation": "LEI",
+                  "displayName": "Leicester Tigers",
+                  "id": "25903",
+                  "links": [
+                    {
+                      "href": "https://www.espn.com/rugby/team/_/id/25903/leicester-tigers",
+                      "rel": [
+                        "clubhouse",
+                        "desktop",
+                        "team"
+                      ],
+                      "text": "Clubhouse"
+                    },
+                    {
+                      "href": "https://en.espn.co.uk/leicester-tigers/rugby/player/caps.html?team=25903",
+                      "rel": [
+                        "caps",
+                        "desktop",
+                        "team"
+                      ],
+                      "text": "Caps"
+                    }
+                  ],
+                  "logos": [
+                    {
+                      "alt": "",
+                      "height": 500,
+                      "href": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25903.png",
+                      "rel": [
+                        "full",
+                        "default"
+                      ],
+                      "width": 500
+                    },
+                    {
+                      "alt": "",
+                      "height": 500,
+                      "href": "https://a.espncdn.com/i/teamlogos/rugby/teams/500-dark/25903.png",
+                      "rel": [
+                        "full",
+                        "dark"
+                      ],
+                      "width": 500
+                    }
+                  ],
+                  "shortDisplayName": "Leicester Tigers"
+                },
+                "type": "team"
+              },
+              {
+                "homeAway": "away",
+                "id": "25908",
+                "order": 1,
+                "team": {
+                  "abbreviation": "LEI",
+                  "displayName": "Leicester Tigers",
+                  "id": "25903",
+                  "links": [
+                    {
+                      "href": "https://www.espn.com/rugby/team/_/id/25903/leicester-tigers",
+                      "rel": [
+                        "clubhouse",
+                        "desktop",
+                        "team"
+                      ],
+                      "text": "Clubhouse"
+                    },
+                    {
+                      "href": "https://en.espn.co.uk/leicester-tigers/rugby/player/caps.html?team=25903",
+                      "rel": [
+                        "caps",
+                        "desktop",
+                        "team"
+                      ],
+                      "text": "Caps"
+                    }
+                  ],
+                  "logos": [
+                    {
+                      "alt": "",
+                      "height": 500,
+                      "href": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25903.png",
+                      "rel": [
+                        "full",
+                        "default"
+                      ],
+                      "width": 500
+                    },
+                    {
+                      "alt": "",
+                      "height": 500,
+                      "href": "https://a.espncdn.com/i/teamlogos/rugby/teams/500-dark/25903.png",
+                      "rel": [
+                        "full",
+                        "dark"
+                      ],
+                      "width": 500
+                    }
+                  ],
+                  "shortDisplayName": "Leicester Tigers"
+                },
+                "type": "team"
+              }
+            ],
+            "date": "2026-12-19T15:05Z",
+            "id": "604646",
+            "neutralSite": false,
+            "notes": [],
+            "status": {
+              "clock": 0,
+              "displayClock": "1'",
+              "period": 0,
+              "type": {
+                "completed": false,
+                "description": "Scheduled",
+                "detail": "Sat, December 19th at 10:05 AM EST",
+                "id": "1",
+                "name": "STATUS_SCHEDULED",
+                "shortDetail": "12/19 - 10:05 AM EST",
+                "state": "pre"
+              }
+            },
+            "ticketsAvailable": false,
+            "timeValid": true,
+            "type": {
+              "abbreviation": "STD",
+              "id": "1",
+              "slug": "standard",
+              "text": "Standard",
+              "type": "standard"
+            },
+            "venue": {
+              "address": {
+                "city": "Leicester",
+                "state": "England"
+              },
+              "fullName": "Mattioli Woods Welford Road Stadium"
+            }
+          }
+        ],
+        "date": "2026-12-19T15:05Z",
+        "id": "604646",
+        "links": [
+          {
+            "href": "https://www.espn.com/rugby/match/_/gameId/604646/league/267979",
+            "isExternal": false,
+            "isPremium": false,
+            "language": "en-US",
+            "rel": [
+              "summary",
+              "desktop",
+              "event"
+            ],
+            "shortText": "Summary",
+            "text": "Summary"
+          },
+          {
+            "href": "http://www.espn.com/rugby/match/_/gameId/604646/league/267979/action/summary",
+            "isExternal": false,
+            "isPremium": false,
+            "language": "en-US",
+            "rel": [
+              "summary",
+              "mobile",
+              "event"
+            ],
+            "shortText": "Summary",
+            "text": "Summary"
+          }
+        ],
+        "name": "Leicester Tigers vs Sale Sharks",
+        "season": {
+          "displayName": "2026-27",
+          "year": 2027
+        },
+        "seasonType": {
+          "abbreviation": "2025/26 Gallagher Premiership",
+          "id": "1",
+          "name": "2025/26 Gallagher Premiership",
+          "type": 1
+        },
+        "shortName": "LEI VS SAL",
+        "timeValid": true
+      }
+    ],
+    "shortDisplayName": "Leicester Tigers",
+    "slug": "leicester-tigers",
+    "standingSummary": "1st",
+    "uid": "s:300~t:25903"
+  }
+}
