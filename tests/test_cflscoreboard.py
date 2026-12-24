@@ -113,3 +113,89 @@ async def test_cflscoreboard(hass, snapshot, mock_call_cflscoreboard_api, mocker
     attributes.pop("last_update", None)
 
     assert attributes == snapshot
+
+
+@freeze_time("2026-12-01 20:00:00")
+@pytest.mark.parametrize(
+    "team_id, expected_state",
+    [
+        ("MTL", "POST"),       # Team in the final round (last round is used)
+        ("SSK", "NOT_FOUND"),  # Team not in the final round
+    ],
+    ids=["offseason_team_in_last_round", "offseason_team_not_in_last_round"],
+)
+async def test_cflscoreboard_offseason(
+    hass, mock_call_cflscoreboard_api, mocker, team_id, expected_state
+):
+    """
+    Regression test for the off-season: every round is 'complete' and the last
+    round ended more than 24 hours ago.  _get_current_schedule() must fall back
+    to the last round instead of raising KeyError: -1.
+    """
+
+    with open("tests/tt/cflscoreboard-rounds.json", "r", encoding="utf-8") as f:
+        rounds = json.load(f)
+
+    for rnd in rounds:
+        rnd["status"] = "complete"
+        for tournament in rnd["tournaments"]:
+            tournament["status"] = "complete"
+
+    # The last round (Grey Cup) has been played between two known teams
+    grey_cup = rounds[-1]["tournaments"][0]
+    grey_cup["homeSquad"] = {
+        "id": 86680,
+        "name": "Montreal Alouettes",
+        "shortName": "MTL",
+        "score": 31,
+    }
+    grey_cup["awaySquad"] = {
+        "id": 88019,
+        "name": "Ottawa RedBlacks",
+        "shortName": "OTT",
+        "score": 24,
+    }
+    grey_cup["winner"] = 86680
+
+    original_side_effect = mock_call_cflscoreboard_api.side_effect
+
+    async def _offseason_api_data(hass, base_url, params, sensor_name, *args, **kwargs):
+        response = await original_side_effect(
+            hass, base_url, params, sensor_name, *args, **kwargs
+        )
+        if "rounds" in base_url:
+            response["data"] = rounds
+        return response
+
+    mock_call_cflscoreboard_api.side_effect = _offseason_api_data
+
+    entry = MockConfigEntry(
+        domain=DOMAIN,
+        title="Sample",
+        data={
+            "league_id": "XXX",
+            "team_id": team_id,
+            "name": "test_offseason",
+            "sport_path": "cflscoreboard",
+            "league_path": "cfl",
+            "timeout": 120,
+            "conference_id": "9999",
+        },
+    )
+
+    mocker.patch("locale.getlocale", return_value=("en", 0))
+
+    entry.add_to_hass(hass)
+    assert await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+
+    sensor_state = hass.states.get("sensor.test_offseason")
+    assert sensor_state is not None
+    assert sensor_state.state == expected_state
+
+    if expected_state == "POST":
+        assert sensor_state.attributes["team_abbr"] == team_id
+        assert sensor_state.attributes["opponent_abbr"] == "OTT"
+        assert sensor_state.attributes["team_score"] == 31
+        assert sensor_state.attributes["opponent_score"] == 24
+        assert sensor_state.attributes["team_winner"] is True

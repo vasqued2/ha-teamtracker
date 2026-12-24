@@ -152,7 +152,7 @@ class CflScoreboardParser(BaseSportParser):
 
         # 3. Fallback Condition: If all rounds are complete and past the 24h window,
         # return the very last round item in the list so the sensor doesn't go blank.
-        return r[-1]
+        return rounds[-1]
 
 
     #
@@ -297,7 +297,7 @@ class CflScoreboardParser(BaseSportParser):
         # In Game Attributes
         self._values.quarter = get_value(tournament, "activePeriod")
         self._values.clock = get_value(tournament, "clock")
-        possession = str(get_value(tournament, "possession", "")).lower()
+        possession = str(get_value(tournament, "possession", default="")).lower()
         if possession == self._team_side:
             self._values.possession = self._values.team_id
         elif possession == self._opponent_side:
