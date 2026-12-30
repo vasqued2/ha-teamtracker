@@ -2,8 +2,10 @@
 from __future__ import annotations
 
 import logging
+import re
 from typing import TYPE_CHECKING
 
+from .const import DEFAULT_LOGO
 from .parse_espn import EspnParser
 from .utils import get_value, season_slug_to_name
 
@@ -47,6 +49,16 @@ class EspnAllParser(EspnParser):
     #    Set sensor attributes that do not rely on the API
     #
     def finalize_sensor_values(self, provider_response) -> bool:
+        # The all-leagues scoreboard has no league logo, so league_logo is
+        # still the default (error) image here. The only league logo ESPN
+        # returns is the team's own league (teams API defaultLeague), so use
+        # it when the matched event is in that league. Set it before the
+        # overrides are applied, so a configured league_logo still wins.
+        if self._values.league_logo == DEFAULT_LOGO:
+            logo = self._default_league_logo(provider_response)
+            if logo:
+                self._values.league_logo = logo
+
         rc = super().finalize_sensor_values(provider_response)
 
         # Determine league_name from data tied to the matched event itself -
@@ -79,3 +91,36 @@ class EspnAllParser(EspnParser):
             self._values.league_name = provider_response.get("lookups", {}).get("derived_league_name", "")
 
         return rc
+
+
+    #
+    #  _default_league_logo()
+    #    Return the team's default league logo if the matched event is in
+    #    that league, otherwise None
+    #
+    def _default_league_logo(self, provider_response) -> str | None:
+        default_league = provider_response.get("lookups", {}).get("default_league")
+        event_id = self._values.event_id
+        if not default_league or not isinstance(event_id, str):
+            return None
+
+        data = provider_response.get("data") or {}
+        events = get_value(data, "events",
+            default=get_value(data, "team", "nextEvent", default=[]))
+        event = next(
+            (e for e in events if isinstance(e, dict) and str(e.get("id")) == event_id),
+            None,
+        )
+        if event is None:
+            return None
+
+        # Schedule and nextEvent events carry a league object, scoreboard
+        # events only the league id inside the uid (s:600~l:700~e:740898)
+        league_id = get_value(event, "league", "id")
+        if league_id is None:
+            match = re.search(r"~l:(\d+)", str(event.get("uid", "")))
+            league_id = match.group(1) if match else None
+
+        if league_id is not None and str(league_id) == default_league["id"]:
+            return default_league["logo"]
+        return None

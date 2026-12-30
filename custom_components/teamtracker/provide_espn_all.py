@@ -698,6 +698,24 @@ class EspnAllLeaguesProvider(EspnProvider):
             self.lookups["derived_league_name"] = derived
 
     @staticmethod
+    def _default_league(team_data) -> dict | None:
+        """Return the id and logo of the team's own league from the teams API.
+
+        The all-leagues scoreboard has no league logos, and the teams API
+        is the only response that carries one: the team's defaultLeague.
+        """
+        if not isinstance(team_data, dict):
+            return None
+        team = team_data.get("team")
+        league = team.get("defaultLeague") if isinstance(team, dict) else None
+        if not isinstance(league, dict) or not league.get("id"):
+            return None
+        for logo in league.get("logos") or []:
+            if isinstance(logo, dict) and logo.get("href"):
+                return {"id": str(league["id"]), "logo": logo["href"]}
+        return None
+
+    @staticmethod
     def _schedule_response_for_dates(schedule_info, date_range):
         """Return cached team-schedule events inside the requested date range."""
         if not schedule_info:
@@ -756,6 +774,9 @@ class EspnAllLeaguesProvider(EspnProvider):
             if cache_is_fresh:
                 _LOGGER.debug("%s: instance_cache hit for '%s'", sensor_name, team_id)
                 self.lookups["derived_league_name"] = cache["derived_league_name"]
+                self.lookups["default_league"] = self._default_league(
+                    (cache.get("team_response") or {}).get("data")
+                )
                 return cache
 
         team_url = f"{ESPN_BASE_URL}/{sport_path}/{league_path}/teams/{team_id}"
@@ -770,6 +791,7 @@ class EspnAllLeaguesProvider(EspnProvider):
         )
         team_response = response
         team_data = response["data"]
+        self.lookups["default_league"] = self._default_league(team_data)
 
         if team_data:
             next_events = team_data.get("team", {}).get("nextEvent", [])
